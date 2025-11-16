@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Here is the summary of the project:",
+    "table": [
+      { "Task": "Design UI", "Status": "Completed", "Owner": "Alice" },
+      { "Task": "Backend API", "Status": "In Progress", "Owner": "Bob" },
+      { "Task": "Testing", "Status": "Pending", "Owner": "Charlie" }
+    ]
+  },
+  {
+    "text": "Client feedback received:",
+    "table": [
+      { "Client": "Acme Corp", "Feedback": "Positive", "Rating": 5 },
+      { "Client": "Beta Inc", "Feedback": "Neutral", "Rating": 3 },
+      { "Client": "Gamma Ltd", "Feedback": "Negative", "Rating": 2 }
+    ]
+  },
+  {
+    "text": "Team performance overview:",
+    "table": [
+      { "Member": "Alice", "Tasks Completed": 10, "Score": 90 },
+      { "Member": "Bob", "Tasks Completed": 8, "Score": 75 },
+      { "Member": "Charlie", "Tasks Completed": 5, "Score": 60 }
+    ]
+  },
+  {
+    "text": "Sprint planning details:",
+    "table": [
+      { "Task": "UI Improvements", "Assigned To": "Alice", "Deadline": "2025-11-20" },
+      { "Task": "API Optimizations", "Assigned To": "Bob", "Deadline": "2025-11-22" },
+      { "Task": "Testing & QA", "Assigned To": "Charlie", "Deadline": "2025-11-25" }
+    ]
+  },
+  {
+    "text": "Here are some new product ideas:",
+    "table": [
+      { "Idea": "AI Chatbot", "Priority": "High" },
+      { "Idea": "Mobile App", "Priority": "Medium" },
+      { "Idea": "Web Dashboard", "Priority": "Low" }
+    ]
+  },
+  {
+    "text": "Sample analytics data:",
+    "table": [
+      { "Metric": "Visitors", "Value": 1200 },
+      { "Metric": "Signups", "Value": 300 },
+      { "Metric": "Revenue", "Value": "$4500" }
+    ]
+  },
+  {
+    "text": "Sales report:",
+    "table": [
+      { "Region": "North", "Sales": 5000 },
+      { "Region": "South", "Sales": 3000 },
+      { "Region": "East", "Sales": 4000 },
+      { "Region": "West", "Sales": 3500 }
+    ]
+  },
+  [
+  {
+    "text": "Here is the report:",
+    "table": [
+      { "Name": "Apple", "Price": 120 },
+      { "Name": "Banana", "Price": 60 }
+    ]
+  },
+  {
+    "text": "Your data:",
+    "table": [
+      { "ID": 1, "Score": 98 },
+      { "ID": 2, "Score": 87 }
+    ]
+  }
+]
+,
+  {
+    "text": "Hello! How can I help you today?",
+    "table": []
+  }
+
+]
